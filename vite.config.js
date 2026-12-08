@@ -5,5 +5,5 @@ import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(),tailwindcss()],
-  base: '/lemon-Resturant-react-js-/',
+  base: '/Lemon-Resturant-react-js-/',
 })
